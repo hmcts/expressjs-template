@@ -3444,7 +3444,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@csstools/selector-specificity", "virtual:aa9d9cc465cd686e29764ae7bc280dc680b08e0f3ea64dcfcbf5a47fbcc5a1ea981e7d8ba0cf6193555c484323e878bb08ec6a82aa1643fd1c203ac450529d8d#npm:5.0.0"],\
           ["@types/postcss-selector-parser", null],\
-          ["postcss-selector-parser", "npm:7.1.6"]\
+          ["postcss-selector-parser", "npm:7.1.8"]\
         ],\
         "packagePeers": [\
           "@types/postcss-selector-parser",\
@@ -8500,15 +8500,6 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/css-what-npm-6.1.0-57f751efbb-c67a3a2d0d.zip/node_modules/css-what/",\
         "packageDependencies": [\
           ["css-what", "npm:6.1.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["cssesc", [\
-      ["npm:3.0.0", {\
-        "packageLocation": "./.yarn/cache/cssesc-npm-3.0.0-15ec56f86f-0e161912c1.zip/node_modules/cssesc/",\
-        "packageDependencies": [\
-          ["cssesc", "npm:3.0.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -15341,7 +15332,7 @@ const RAW_RUNTIME_STATE =
           ["icss-utils", "virtual:efd36215500954195de601e9c08dc44a1f062896935db9c6bd0490fddd68ebbda277211363b631530dfc51124775ee67cab035f7ad20b4f0f89e3fdc68506721#npm:5.1.0"],\
           ["postcss", "npm:8.5.28"],\
           ["postcss-modules-local-by-default", "virtual:efd36215500954195de601e9c08dc44a1f062896935db9c6bd0490fddd68ebbda277211363b631530dfc51124775ee67cab035f7ad20b4f0f89e3fdc68506721#npm:4.2.0"],\
-          ["postcss-selector-parser", "npm:7.1.6"],\
+          ["postcss-selector-parser", "npm:7.1.8"],\
           ["postcss-value-parser", "npm:4.2.0"]\
         ],\
         "packagePeers": [\
@@ -15365,7 +15356,7 @@ const RAW_RUNTIME_STATE =
           ["@types/postcss", null],\
           ["postcss", "npm:8.5.28"],\
           ["postcss-modules-scope", "virtual:efd36215500954195de601e9c08dc44a1f062896935db9c6bd0490fddd68ebbda277211363b631530dfc51124775ee67cab035f7ad20b4f0f89e3fdc68506721#npm:3.2.1"],\
-          ["postcss-selector-parser", "npm:7.1.6"]\
+          ["postcss-selector-parser", "npm:7.1.8"]\
         ],\
         "packagePeers": [\
           "@types/postcss",\
@@ -15451,11 +15442,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["postcss-selector-parser", [\
-      ["npm:7.1.6", {\
-        "packageLocation": "./.yarn/cache/postcss-selector-parser-npm-7.1.6-7fb01458ca-8b00b63c8a.zip/node_modules/postcss-selector-parser/",\
+      ["npm:7.1.8", {\
+        "packageLocation": "./.yarn/cache/postcss-selector-parser-npm-7.1.8-81fbd76e4a-4e91895bac.zip/node_modules/postcss-selector-parser/",\
         "packageDependencies": [\
-          ["cssesc", "npm:3.0.0"],\
-          ["postcss-selector-parser", "npm:7.1.6"],\
+          ["postcss-selector-parser", "npm:7.1.8"],\
           ["util-deprecate", "npm:1.0.2"]\
         ],\
         "linkType": "HARD"\
@@ -17493,7 +17483,7 @@ const RAW_RUNTIME_STATE =
           ["postcss", "npm:8.5.28"],\
           ["postcss-resolve-nested-selector", "npm:0.1.6"],\
           ["postcss-safe-parser", "virtual:aa9d9cc465cd686e29764ae7bc280dc680b08e0f3ea64dcfcbf5a47fbcc5a1ea981e7d8ba0cf6193555c484323e878bb08ec6a82aa1643fd1c203ac450529d8d#npm:7.0.1"],\
-          ["postcss-selector-parser", "npm:7.1.6"],\
+          ["postcss-selector-parser", "npm:7.1.8"],\
           ["postcss-value-parser", "npm:4.2.0"],\
           ["resolve-from", "npm:5.0.0"],\
           ["string-width", "npm:4.2.3"],\
@@ -17626,7 +17616,7 @@ const RAW_RUNTIME_STATE =
           ["mdn-data", "npm:2.21.0"],\
           ["postcss-media-query-parser", "npm:0.2.3"],\
           ["postcss-resolve-nested-selector", "npm:0.1.6"],\
-          ["postcss-selector-parser", "npm:7.1.6"],\
+          ["postcss-selector-parser", "npm:7.1.8"],\
           ["postcss-value-parser", "npm:4.2.0"],\
           ["stylelint", "npm:16.18.0"],\
           ["stylelint-scss", "virtual:b3c0968439b4d4c2e1f94d9aa2c30aee7a9f1ff3962b9ea1cc71df329df9defbba8fd7d108c3ec40281588eb13c9633812c01e26969ecef660c20062a524804d#npm:6.11.1"]\
